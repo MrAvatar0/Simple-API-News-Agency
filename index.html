@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API News Agency | Latest World News</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <h1 class="logo"><i class="fas fa-newspaper"></i>API News Agency</h1>
+                <p class="tagline">Latest world news at a glance</p>
+            </div>
+        </div>
+    </header>
+
+    <nav class="categories">
+        <div class="container">
+            <ul class="category-list">
+                <li><button class="cat-btn active" data-category="general">General</button></li>
+                <li><button class="cat-btn" data-category="technology">Technology</button></li>
+                <li><button class="cat-btn" data-category="business">Business</button></li>
+                <li><button class="cat-btn" data-category="sports">Sports</button></li>
+                <li><button class="cat-btn" data-category="entertainment">Entertainment</button></li>
+                <li><button class="cat-btn" data-category="science">Science</button></li>
+                <li><button class="cat-btn" data-category="health">Health</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="search-section">
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search...">
+                <button id="search-btn"><i class="fas fa-search"></i> Search</button>
+            </div>
+        </div>
+
+        <div class="news-container" id="news-container">
+            <!-- اخبار با جاوااسکریپت نمایش داده می‌شوند -->
+            <div class="loader" id="loader">
+                <i class="fas fa-spinner fa-spin"></i> در حال بارگذاری اخبار...
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
